@@ -183,5 +183,6 @@ https://github.com/bearsaturday/BEARSaturday.Skeleton/blob/master/composer.json
 問題があれば[issue](https://github.com/bearsaturday/BEAR.Saturday/issues)で教えてください。
 
 追記：
-0.10.6 pear.php.net非依存最初のリリース
-0.10.7 pear/Net_Agent_Mobile 追加 https://github.com/bearsaturday/BEAR.Saturday/releases/tag/0.10.7
+
+ * 0.10.6 pear.php.net非依存最初のリリース
+ * 0.10.7 pear/Net_Agent_Mobile 追加 https://github.com/bearsaturday/BEAR.Saturday/releases/tag/0.10.7
