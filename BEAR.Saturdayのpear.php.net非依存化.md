@@ -180,4 +180,4 @@ composer.jsonについて、スケルトンのcomposer.jsonも参考にしてく
 
 https://github.com/bearsaturday/BEARSaturday.Skeleton/blob/master/composer.json
 
-問題があればissueで教えてください。
+問題があれば[issue](https://github.com/bearsaturday/BEAR.Saturday/issues)で教えてください。
