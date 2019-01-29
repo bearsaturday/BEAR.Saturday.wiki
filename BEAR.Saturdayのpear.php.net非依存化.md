@@ -24,7 +24,7 @@ PEARサイトの依存を無くす為に調査すると、PEARのパッケージ
 アプリケーション側では以下の２点に対応する必要があります。
 
  * `composer update`で最新のBEAR.Saturdayをインストール
- * アプリケーションの`composer.json`の`repositories`と`autoload`の箇所を変更
+ * アプリケーションの`composer.json`の`repositories`と`autoload`と`include-path'の箇所を変更
 
 
 ```json
@@ -174,6 +174,12 @@ PEARサイトの依存を無くす為に調査すると、PEARのパッケージ
             "vendor/pear"
         ],
     },
+```
+```json
+"include-path": [
+    "./",
+    "./vendor/pear/net_useragent_mobile/"
+],
 ```
 
 composer.jsonについて、スケルトンのcomposer.jsonも参考にしてください。
