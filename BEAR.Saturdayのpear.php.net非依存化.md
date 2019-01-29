@@ -176,10 +176,10 @@ PEARサイトの依存を無くす為に調査すると、PEARのパッケージ
     },
 ```
 ```json
-"include-path": [
-    "./",
-    "./vendor/pear/net_useragent_mobile/"
-],
+    "include-path": [
+        "./",
+        "./vendor/pear/net_useragent_mobile/"
+    ],
 ```
 
 composer.jsonについて、スケルトンのcomposer.jsonも参考にしてください。
